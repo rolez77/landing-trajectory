@@ -1,0 +1,5 @@
+/Users/rolez/gnc2/build/Qt_6_11_0_for_macOS-Debug/CMakeFiles/gnc2.dir
+/Users/rolez/gnc2/build/Qt_6_11_0_for_macOS-Debug/CMakeFiles/edit_cache.dir
+/Users/rolez/gnc2/build/Qt_6_11_0_for_macOS-Debug/CMakeFiles/rebuild_cache.dir
+/Users/rolez/gnc2/build/Qt_6_11_0_for_macOS-Debug/CMakeFiles/gnc2_autogen_timestamp_deps.dir
+/Users/rolez/gnc2/build/Qt_6_11_0_for_macOS-Debug/CMakeFiles/gnc2_autogen.dir

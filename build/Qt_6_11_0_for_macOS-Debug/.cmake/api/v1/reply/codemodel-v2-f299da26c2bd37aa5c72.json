@@ -1,0 +1,78 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-f5ebdc15457944623624.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "gnc2",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "gnc2::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-gnc2-Debug-2bbd155d3f58acec34d4.json",
+					"name" : "gnc2",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "gnc2_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-gnc2_autogen-Debug-49ef8f6a01d22eb55e70.json",
+					"name" : "gnc2_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "gnc2_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-gnc2_autogen_timestamp_deps-Debug-86ef93d87239164694c2.json",
+					"name" : "gnc2_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/Users/rolez/gnc2/build/Qt_6_11_0_for_macOS-Debug",
+		"source" : "/Users/rolez/gnc2"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}
